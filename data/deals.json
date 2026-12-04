@@ -1701,11 +1701,11 @@
     "score": 9.2,
     "icon": "📶",
     "benefits": [
-      "€26 p/m · vaste lage prijs",
+      "€27,50 p/m · vaste lage prijs",
       "Onbeperkt 5G-internet voor thuis",
       "Maandelijks opzegbaar"
     ],
-    "price": "€26 p/m",
+    "price": "€27,50 p/m",
     "featured": false,
     "dealType": "Vaste lage prijs",
     "giftName": "5G-modem in bruikleen",
@@ -1713,8 +1713,8 @@
     "cashbackValue": 0,
     "discountValue": 0,
     "extraValue": 0,
-    "monthlyPrice": 26,
-    "originalMonthlyPrice": 26,
+    "monthlyPrice": 27.5,
+    "originalMonthlyPrice": 27.5,
     "contractLengthMonths": 1,
     "affiliateUrl": "https://www.awin1.com/cread.php?s=4807722&v=125580&q=607385&r=2947269",
     "benefitBreakdown": {
@@ -1724,7 +1724,7 @@
       "extra": 0
     },
     "seoSlug": "odido-klik-en-klaar",
-    "updatedAt": "2026-09-03",
+    "updatedAt": "2026-12-04",
     "meerPakScore": 92,
     "url": "https://www.awin1.com/cread.php?s=4807722&v=125580&q=607385&r=2947269",
     "network": "awin",
@@ -1733,7 +1733,7 @@
     "merchantId": "odido-klik-klaar",
     "deepLink": "https://www.awin1.com/cread.php?s=4807722&v=125580&q=607385&r=2947269",
     "affiliateStatus": "approved",
-    "lastCheckedAt": "2026-11-23",
+    "lastCheckedAt": "2026-12-04",
     "dealStatus": "active",
     "publicationStatus": "published",
     "startsAt": null,
@@ -1741,18 +1741,18 @@
     "sourceType": "Officiële Awin-creative en officiële Odido-productpagina",
     "sourceId": "4807722",
     "adminNotes": "Odido Klik & Klaar via Awin advertiser 125580. MeerPakkers is door het programma uitgenodigd en aangesloten. Officiële Awin-creative 4807722 en publisher-ID 2947269 gebruikt.",
-    "termsSummary": "Klik&Klaar Internet kost €26 p/m. Dit is volgens Odido een vaste lage prijs en geen tijdelijke actieprijs, m.u.v. inflatiecorrectie. Het abonnement biedt onbeperkt 5G Internet Only in Nederland, is maandelijks opzegbaar en bevat een 5G-modem in bruikleen. Er gelden eenmalige activatiekosten van €20. De haalbare snelheid en beschikbaarheid hangen af van het adres en de 5G-dekking.",
-    "lastDataReviewAt": "2026-11-23",
+    "termsSummary": "Klik&Klaar Internet kost sinds 2 december 2026 €27,50 p/m. Volgens de Awin-partnerupdate is de maandprijs verhoogd van €26 naar €27,50 en moeten promoties daarop worden aangepast. Het abonnement biedt onbeperkt 5G Internet Only in Nederland, is maandelijks opzegbaar en bevat een 5G-modem in bruikleen. De overige voorwaarden blijven leidend op de officiële Odido-bestemming.",
+    "lastDataReviewAt": "2026-12-04",
     "ctaLabel": "Bekijk Klik&Klaar",
     "detailCtaLabel": "Bekijk Klik&Klaar bij Odido",
     "benefitDisplayType": "included",
     "detailTitle": "Odido Klik&Klaar Internet",
-    "detailIntro": "Klik&Klaar is 5G-internet voor thuis zonder vaste kabel naar je woning. Je sluit het 5G-modem aan op een stopcontact en kunt snel online. Odido vermeldt een vaste prijs van €26 per maand en het abonnement is maandelijks opzegbaar.",
+    "detailIntro": "Klik&Klaar is 5G-internet voor thuis zonder vaste kabel naar je woning. Je sluit het 5G-modem aan op een stopcontact en kunt snel online. Per 2 december 2026 is de maandprijs volgens de Awin-partnerupdate verhoogd naar €27,50 per maand. Het abonnement is maandelijks opzegbaar.",
     "detailBenefits": [
       {
         "type": "extra",
-        "title": "€26 per maand",
-        "sub": "Vaste lage prijs volgens Odido; m.u.v. inflatiecorrectie"
+        "title": "€27,50 per maand",
+        "sub": "Nieuwe maandprijs sinds 2 december 2026 volgens Awin / Odido"
       },
       {
         "type": "extra",
@@ -1765,20 +1765,20 @@
         "sub": "Geen jaar- of tweejaarscontract nodig"
       }
     ],
-    "detailSummaryValue": "€26 p/m · maandelijks opzegbaar",
-    "priceDuringDiscount": "€26 p/m",
+    "detailSummaryValue": "€27,50 p/m · maandelijks opzegbaar",
+    "priceDuringDiscount": "€27,50 p/m",
     "priceAfterDiscount": "Geen tijdelijke actieprijs; m.u.v. inflatiecorrectie",
-    "officialBannerUrl": "https://www.awin1.com/cshow.php?s=4807722&v=125580&q=607385&r=2947269",
+    "officialBannerUrl": "",
     "officialBannerClickUrl": "https://www.awin1.com/cread.php?s=4807722&v=125580&q=607385&r=2947269",
-    "officialBannerLabel": "Officiële Odido Klik&Klaar-creative",
-    "officialBannerSize": "Awin creative 4807722 · vierkant",
+    "officialBannerLabel": "",
+    "officialBannerSize": "",
     "summaryLine": "5G-internet voor thuis · maandelijks opzegbaar",
     "detailIntroTitle": "Odido Klik&Klaar",
     "detailIntroSubtitle": "5G-internet voor thuis zonder vaste aansluiting",
     "detailIntroCards": [
       {
         "title": "Vaste prijs",
-        "text": "€26 per maand"
+        "text": "€27,50 per maand"
       },
       {
         "title": "Flexibel",
@@ -1792,25 +1792,24 @@
     "detailWhyTitle": "Wanneer is Klik&Klaar interessant?",
     "detailWhyText": "Klik&Klaar is bedoeld voor wie alleen internet nodig heeft en snel zonder vaste aansluiting online wil. Het gebruikt het mobiele 5G-netwerk van Odido. Daardoor zijn dekking, plaatsing van het modem en drukte op het netwerk belangrijk voor de haalbare snelheid.",
     "detailConditionItems": [
-      "€26 p/m; volgens Odido geen tijdelijke actieprijs",
-      "Eenmalige activatiekosten: €20",
+      "€27,50 p/m sinds 2 december 2026",
       "Onbeperkt 5G Internet Only in Nederland",
       "5G-modem in bruikleen",
       "Maandelijks opzegbaar",
-      "Verwachte maximale snelheid verschilt per locatie en kan volgens Odido circa 5 tot 300 Mbit/s zijn",
+      "Verwachte maximale snelheid verschilt per locatie",
       "Doe de postcode- en dekkingscheck voordat je bestelt"
     ],
-    "contractPriceLabel": "€26 p/m",
+    "contractPriceLabel": "€27,50 p/m",
     "providerDescriptionTitle": "Over Odido Klik&Klaar",
     "providerDescription": "Klik&Klaar is het flexibele Internet Only-product van Odido via het mobiele 5G-netwerk. Je gebruikt een 5G-modem dat je zelf aansluit. Beschikbaarheid en snelheid verschillen per locatie, daarom blijft de postcode- en dekkingscheck leidend.",
     "detailConditionNote": "Heb je op hetzelfde adres ook een geschikt mobiel abonnement van Odido of Ben, dan kan Odido Klantvoordeel extra voordeel geven. Controleer de actuele voorwaarden en het persoonlijke eindaanbod bij Odido.",
     "officialSourceUrl": "https://www.odido.nl/shop/internet/product/klik-en-klaar",
-    "sourceVerifiedAt": "2026-11-23",
-    "sourceVerifiedNotes": "Odido Klik&Klaar gecontroleerd op 23 november 2026: €26 p/m, onbeperkt 5G, maandelijks opzegbaar en €20 activatiekosten.",
-    "cardImage": "https://www.awin1.com/cshow.php?s=4807722&v=125580&q=607385&r=2947269",
-    "cardImageAlt": "Officiële Odido Klik&Klaar-banner voor 5G-internet voor thuis",
-    "cardImageSource": "Officiële Awin-creative 4807722 van Odido Klik & Klaar",
-    "cardImageVariant": "square-large",
+    "sourceVerifiedAt": "2026-12-04",
+    "sourceVerifiedNotes": "Awin-partnerupdate van 2 december 2026: Odido Klik&Klaar maandprijs verhoogd van €26 naar €27,50; gevraagd om promoties aan te passen.",
+    "cardImage": "",
+    "cardImageAlt": "",
+    "cardImageSource": "",
+    "cardImageVariant": "",
     "detailCheckItems": [
       "Controleer eerst de 5G-dekking op je adres",
       "Houd rekening met €20 eenmalige activatiekosten",
